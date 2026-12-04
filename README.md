@@ -1,4 +1,4 @@
-# EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
+EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
 | **Name:Dharshana S** | | **Reg. No.:26011895** | |
 |---|---|---|---|
@@ -58,14 +58,14 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-<img width="1183" height="610" alt="Screenshot 2026-12-03 235710" src="https://github.com/user-attachments/assets/d295c411-dc98-477c-8de5-7fda9799f172" />
-
+<img width="1026" height="583" alt="Screenshot 2026-12-04 191819" src="https://github.com/user-attachments/assets/35c4359c-059f-4afa-8bb5-6405007cf189" />
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-<img width="1080" height="697" alt="WhatsApp Image 2026-12-03 at 11 58 17 PM" src="https://github.com/user-attachments/assets/675978a3-89d9-4974-bd48-ebd39c10f9d1" />
+<img width="1032" height="576" alt="Screenshot 2026-12-04 191854" src="https://github.com/user-attachments/assets/c7cf6469-ef4c-4d8e-835b-0539e8545262" />
+
 
 
 **Figure 3:** Virtual Lab – negative displacement of core
@@ -76,7 +76,9 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-<img width="1080" height="697" alt="WhatsApp Image 2026-12-03 at 11 58 17 PM" src="https://github.com/user-attachments/assets/fb58ee61-4c33-42e6-a8ff-fc8b5f9b0b53" />
+
+<img width="1057" height="593" alt="Screenshot 2026-12-04 192017" src="https://github.com/user-attachments/assets/9e43352f-e712-4c33-a5de-689fd3c54132" />
+
 
 ### B. Negative displacement of core
 
@@ -93,12 +95,11 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 
 ## MODEL GRAPH
-<img width="1216" height="393" alt="Screenshot 2026-12-04 000351" src="https://github.com/user-attachments/assets/c9cbc23d-4530-448f-b3b0-85e6ad02500e" />
 
+<img width="1042" height="758" alt="Screenshot 2026-12-04 212811" src="https://github.com/user-attachments/assets/2eadbe39-3d60-4fd6-9945-f5ebdedff87d" />
 
 
 ### Displacement vs output voltage (positive and negative directions)
-<img width="1202" height="467" alt="Screenshot 2026-12-04 000012" src="https://github.com/user-attachments/assets/5312a68d-3b92-43cf-890d-36c1122650e8" />
 
 
 **Figure 4:** LVDT characteristics
